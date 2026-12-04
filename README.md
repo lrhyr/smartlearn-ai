@@ -1,10 +1,10 @@
-﻿# 智学伴 SmartLearn · 基于大模型与 RAG 的课程知识库智能问答系统
+# 智学伴 SmartLearn · 基于大模型与 RAG 的课程知识库智能问答系统
 
 > 互联网应用开发技术 · 课程项目　|　JavaWeb MVC 分层 + 检索增强生成（RAG）+ SSE 流式输出
 
 ## 在线访问
 
-🌐 **https://terminals-programming-diary-powerful.trycloudflare.com**
+🌐 **https://advantage-excitement-fastest-specialized.trycloudflare.com**
 
 | 账号 | 密码 | 角色 |
 |---|---|---|

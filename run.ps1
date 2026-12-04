@@ -1,4 +1,4 @@
-# 智学伴 一键启动脚本
+﻿# 智学伴 一键启动脚本
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
