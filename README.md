@@ -1,17 +1,17 @@
-# 智学伴 SmartLearn · 基于大模型与 RAG 的课程知识库智能问答系统
+﻿# 智学伴 SmartLearn · 基于大模型与 RAG 的课程知识库智能问答系统
 
 > 互联网应用开发技术 · 课程项目　|　JavaWeb MVC 分层 + 检索增强生成（RAG）+ SSE 流式输出
 
 ## 在线访问
 
-🌐 **https://disk-person-butterfly-admitted.trycloudflare.com**
+🌐 **https://terminals-programming-diary-powerful.trycloudflare.com**
 
 | 账号 | 密码 | 角色 |
 |---|---|---|
 | admin | 123456 | 管理员 |
 | student | 123456 | 学生 |
 
-> 该地址通过 Cloudflare Tunnel 映射到本机运行的 Java 服务，属于临时公网地址：隧道重启后会变化，本机服务关闭则不可访问。
+> 该地址通过 Cloudflare Tunnel 映射到本机运行的 Java 服务。免费临时隧道（trycloudflare）没有可用性保证，Cloudflare 可能回收域名或隧道重启后地址会变化；如果打不开，请查看最新地址或联系作者重新生成。
 
 ![登录页](shots/user-01-login.png)
 
