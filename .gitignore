@@ -1,0 +1,17 @@
+# 编译产物
+classes/
+*.class
+
+# 运行数据（首次运行会自动生成并写入种子数据）
+data/
+
+# 本机浏览器缓存
+.chrome-profile/
+ragtest.txt
+
+# IDE / 系统
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
